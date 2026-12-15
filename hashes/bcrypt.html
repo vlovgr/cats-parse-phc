@@ -174,10 +174,10 @@
         <pre><code class="nohighlight"><span class="keyword">import</span><span> </span><span class="identifier">cats</span><span>.</span><span class="identifier">parse</span><span>.</span><span class="identifier">phc</span><span>.</span><span class="type-name">Bcrypt</span><span>
 
 </span><span class="keyword">val</span><span> </span><span class="identifier">bcrypt</span><span> = </span><span class="type-name">Bcrypt</span><span>.</span><span class="identifier">parse</span><span>(</span><span class="string-literal">&quot;$2b$10$69SrwAoAUNC5F.gtLEvrNON6VQ5EX89vNqLEqU655Oy9PeT/HRM/a&quot;</span><span>)
-</span><span class="comment">// bcrypt: Either[PhcException, Bcrypt] = Right(Bcrypt(version = BcryptVersion(2b), cost = BcryptCost(10), salt = BcryptSalt(69SrwAoAUNC5F.gtLEvrNO), hash = BcryptHash(N6VQ5EX89vNqLEqU655Oy9PeT/HRM/a)))
+</span><span class="comment">// bcrypt: Either[PhcException, Bcrypt] = Right(Bcrypt(version = BcryptVersion(2b), cost = BcryptCost(10), salt = BcryptSalt(***), hash = BcryptHash(***)))
 </span><span>
 </span><span class="keyword">val</span><span> </span><span class="identifier">phc</span><span> = </span><span class="identifier">bcrypt</span><span>.</span><span class="identifier">flatMap</span><span>(</span><span class="identifier">_</span><span>.</span><span class="identifier">toPhc</span><span>)
-</span><span class="comment">// phc: Either[PhcException, Phc] = Right(Phc(id = PhcId(bcrypt), version = Some(PhcVersion(98)), params = PhcParams(PhcParam(r=10)), salt = Some(PhcSalt(8/UtyCqCWPE7HAivNGxtPQ)), hash = Some(PhcHash(P8XS7GZ+/xPsNGsW877Q0/RgVBJTOBc))))
+</span><span class="comment">// phc: Either[PhcException, Phc] = Right(Phc(id = PhcId(bcrypt), version = Some(PhcVersion(98)), params = PhcParams(PhcParam(r=10)), salt = Some(PhcSalt(***)), hash = Some(PhcHash(***))))
 </span><span>
 </span><span class="identifier">phc</span><span>.</span><span class="identifier">map</span><span>(</span><span class="identifier">_</span><span>.</span><span class="identifier">show</span><span>)
 </span><span class="comment">// res0: Either[PhcException, String] = Right($bcrypt$v=98$r=10$8/UtyCqCWPE7HAivNGxtPQ$P8XS7GZ+/xPsNGsW877Q0/RgVBJTOBc)
@@ -189,7 +189,7 @@
         <pre class="keep-together pdf epub"><code class="nohighlight"><span class="keyword">import</span><span> </span><span class="identifier">cats</span><span>.</span><span class="identifier">parse</span><span>.</span><span class="identifier">phc</span><span>.</span><span class="identifier">syntax</span><span>.*
 
 </span><span class="string-literal">bcrypt&quot;$</span><span class="substitution">$2a</span><span class="string-literal">$</span><span class="substitution">$12</span><span class="string-literal">$</span><span class="substitution">$FoNsj8vKI9vE1</span><span class="string-literal">/ijbIoe6evjenGlzFMTv3maAc2wtCc8Jhf.GmRkW&quot;</span><span>
-</span><span class="comment">// res2: Bcrypt = Bcrypt(version = BcryptVersion(2a), cost = BcryptCost(12), salt = BcryptSalt(FoNsj8vKI9vE1/ijbIoe6e), hash = BcryptHash(vjenGlzFMTv3maAc2wtCc8Jhf.GmRkW))</span></code></pre>
+</span><span class="comment">// res2: Bcrypt = Bcrypt(version = BcryptVersion(2a), cost = BcryptCost(12), salt = BcryptSalt(***), hash = BcryptHash(***))</span></code></pre>
 
         
 

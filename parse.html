@@ -174,7 +174,7 @@
         <pre class="keep-together pdf epub"><code class="nohighlight"><span class="keyword">import</span><span> </span><span class="identifier">cats</span><span>.</span><span class="identifier">parse</span><span>.</span><span class="identifier">phc</span><span>.</span><span class="type-name">Phc</span><span>
 
 </span><span class="type-name">Phc</span><span>.</span><span class="identifier">parse</span><span>(</span><span class="string-literal">&quot;$argon2id$v=19$m=65536,t=2,p=1$gZiV/M1gPc22ElAH/Jh1Hw$CWOrkoo7oJBQ/iyh7uJ0LO2aLEfrHwTWllSAxT0zRno&quot;</span><span>)
-</span><span class="comment">// res0: Either[PhcException, Phc] = Right(Phc(id = PhcId(argon2id), version = Some(PhcVersion(19)), params = PhcParams(PhcParam(m=65536), PhcParam(t=2), PhcParam(p=1)), salt = Some(PhcSalt(gZiV/M1gPc22ElAH/Jh1Hw)), hash = Some(PhcHash(CWOrkoo7oJBQ/iyh7uJ0LO2aLEfrHwTWllSAxT0zRno))))</span></code></pre>
+</span><span class="comment">// res0: Either[PhcException, Phc] = Right(Phc(id = PhcId(argon2id), version = Some(PhcVersion(19)), params = PhcParams(PhcParam(m=65536), PhcParam(t=2), PhcParam(p=1)), salt = Some(PhcSalt(***)), hash = Some(PhcHash(***))))</span></code></pre>
         <p>Failures are returned as a <a class="api" href="api/cats/parse/phc/PhcException.html">PhcException</a>, with a message that leaves out salts and hashes, so that it can be logged. Parse failures are a <code>ParseError</code>, with the cats-parse error available.</p>
         <pre class="keep-together pdf epub"><code class="nohighlight"><span class="type-name">Phc</span><span>.</span><span class="identifier">parse</span><span>(</span><span class="string-literal">&quot;$Argon2id$v=19$m=65536,t=2,p=1$gZiV/M1gPc22ElAH/Jh1Hw$CWOrkoo7oJBQ/iyh7uJ0LO2aLEfrHwTWllSAxT0zRno&quot;</span><span>)
 </span><span class="comment">// res1: Either[PhcException, Phc] = Left(cats.parse.phc.PhcException$ParseError: failed to parse the PHC string at offset 1: must be char: &#39;-&#39;; must be a char within the range of: [&#39;0&#39;, &#39;9&#39;]; must be a char within the range of: [&#39;a&#39;, &#39;z&#39;])</span></code></pre>
@@ -182,7 +182,7 @@
         <pre class="keep-together pdf epub"><code class="nohighlight"><span class="keyword">import</span><span> </span><span class="identifier">cats</span><span>.</span><span class="identifier">parse</span><span>.</span><span class="identifier">phc</span><span>.</span><span class="identifier">syntax</span><span>.*
 
 </span><span class="string-literal">phc&quot;$</span><span class="substitution">$argon2id</span><span class="string-literal">$</span><span class="substitution">$v</span><span class="string-literal">=19$</span><span class="substitution">$m</span><span class="string-literal">=65536,t=2,p=1$</span><span class="substitution">$gZiV</span><span class="string-literal">/M1gPc22ElAH/Jh1Hw$</span><span class="substitution">$CWOrkoo7oJBQ</span><span class="string-literal">/iyh7uJ0LO2aLEfrHwTWllSAxT0zRno&quot;</span><span>
-</span><span class="comment">// res2: Phc = Phc(id = PhcId(argon2id), version = Some(PhcVersion(19)), params = PhcParams(PhcParam(m=65536), PhcParam(t=2), PhcParam(p=1)), salt = Some(PhcSalt(gZiV/M1gPc22ElAH/Jh1Hw)), hash = Some(PhcHash(CWOrkoo7oJBQ/iyh7uJ0LO2aLEfrHwTWllSAxT0zRno)))</span></code></pre>
+</span><span class="comment">// res2: Phc = Phc(id = PhcId(argon2id), version = Some(PhcVersion(19)), params = PhcParams(PhcParam(m=65536), PhcParam(t=2), PhcParam(p=1)), salt = Some(PhcSalt(***)), hash = Some(PhcHash(***)))</span></code></pre>
 
         
 
