@@ -24,7 +24,7 @@
    </dd>
    <dt class="body-small">Source</dt>
    <dd class="body-medium">
-    <a href="https://github.com/vlovgr/cats-parse-phc/blob/cc0fd76086706cd917309fe19630968594f57d1c/modules/core/shared/src/main/scala/cats/parse/phc/BcryptSalt.scala#L39" target="_blank">BcryptSalt.scala</a>
+    <a href="https://github.com/vlovgr/cats-parse-phc/blob/0ba77777e20f923e114e22a23c68ec9a817d1a84/modules/core/shared/src/main/scala/cats/parse/phc/BcryptSalt.scala#L35" target="_blank">BcryptSalt.scala</a>
    </dd>
    <dt class="body-small">Graph</dt>
    <dd class="body-medium">
@@ -36,12 +36,18 @@
 node1 [id=node1, label="<span style=\"color: #FFFFFF;\">class <span data-unresolved-link=\"\" t=\"n\">Object</span></span>", class="class vertex"];
 node2 [id=node2, label="<span style=\"color: #FFFFFF;\">class <span data-unresolved-link=\"\" t=\"n\">Any</span></span>", class="class vertex"];
 node3 [id=node3, label="<span style=\"color: #FFFFFF;\">trait <span data-unresolved-link=\"\" t=\"n\">Matchable</span></span>", class="trait vertex"];
+node4 [id=node4, label="<span style=\"color: #FFFFFF;\">trait <span data-unresolved-link=\"\" t=\"n\">Sum</span></span>", class="trait vertex"];
+node5 [id=node5, label="<span style=\"color: #FFFFFF;\">trait <span data-unresolved-link=\"\" t=\"n\">Mirror</span></span>", class="trait vertex"];
 
 
  node0 -> node1;
 node1 -> node2;
 node1 -> node3;
 node3 -> node2;
+node0 -> node4;
+node4 -> node1;
+node4 -> node5;
+node5 -> node1;
 
 }
 </script>
@@ -50,6 +56,12 @@ node3 -> node2;
    <dt class="body-small">Supertypes</dt>
    <dd class="body-medium">
     <div class="mono-small-block supertypes">
+     <div>
+      trait <span data-unresolved-link="" t="n">Sum</span>
+     </div>
+     <div>
+      trait <span data-unresolved-link="" t="n">Mirror</span>
+     </div>
      <div>
       class <span data-unresolved-link="" t="n">Object</span>
      </div>
@@ -83,6 +95,95 @@ node3 -> node2;
  <div class="membersList expand">
   <div class="tabs">
    <div class="contents">
+    <section id="Type-members">
+     <div data-togglable="Type members" class="tab expand">
+      <div class="member-group-header">
+       <h3 data-togglable="Type members" class="h400">Type members</h3>
+      </div>
+      <section id="Inherited-and-Abstract-types">
+       <div class="documentableList expand">
+        <div class="documentableList-expander">
+         <button class="icon-button show-content expand"></button>
+         <h4 class="groupHeader h200">Inherited and Abstract types</h4>
+        </div>
+        <div class="documentableElement" id="MirroredElemLabels-0" data-f-inherited="Mirror">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">type </span></span><a href="BcryptSalt$.html#MirroredElemLabels-0" t="n" class="documentableName ">MirroredElemLabels</a><span t="k"> &lt;: </span><span data-unresolved-link="" t="t">Tuple</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>The names of the product elements</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p><span>The names of the product elements</span></p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">Mirror</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/vlovgr/cats-parse-phc/blob/0ba77777e20f923e114e22a23c68ec9a817d1a84/library/src/scala/deriving/Mirror.scala#L14" target="_blank">Mirror.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="MirroredLabel-0" data-f-inherited="Mirror">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">type </span></span><a href="BcryptSalt$.html#MirroredLabel-0" t="n" class="documentableName ">MirroredLabel</a><span t="k"> &lt;: </span><a href="https://www.scala-lang.org/api/2.13.18/scala/Predef$.html#String" t="t">String</a>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>The name of the type</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p><span>The name of the type</span></p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Inherited from:</dt>
+              <dd class="body-medium">
+               <span data-unresolved-link="">Mirror</span>
+              </dd>
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/vlovgr/cats-parse-phc/blob/0ba77777e20f923e114e22a23c68ec9a817d1a84/library/src/scala/deriving/Mirror.scala#L11" target="_blank">Mirror.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+       </div>
+      </section>
+     </div>
+    </section>
     <section id="Value-members">
      <div data-togglable="Value members" class="tab expand">
       <div class="member-group-header">
@@ -114,7 +215,7 @@ node3 -> node2;
              <dl class="attributes attributes-small">
               <dt class="body-small">Source</dt>
               <dd class="body-medium">
-               <a href="https://github.com/vlovgr/cats-parse-phc/blob/cc0fd76086706cd917309fe19630968594f57d1c/modules/core/shared/src/main/scala/cats/parse/phc/BcryptSalt.scala#L40" target="_blank">BcryptSalt.scala</a>
+               <a href="https://github.com/vlovgr/cats-parse-phc/blob/0ba77777e20f923e114e22a23c68ec9a817d1a84/modules/core/shared/src/main/scala/cats/parse/phc/BcryptSalt.scala#L36" target="_blank">BcryptSalt.scala</a>
               </dd>
              </dl>
             </div>
@@ -142,7 +243,7 @@ node3 -> node2;
              <dl class="attributes attributes-small">
               <dt class="body-small">Source</dt>
               <dd class="body-medium">
-               <a href="https://github.com/vlovgr/cats-parse-phc/blob/cc0fd76086706cd917309fe19630968594f57d1c/modules/core/shared/src/main/scala/cats/parse/phc/BcryptSalt.scala#L43" target="_blank">BcryptSalt.scala</a>
+               <a href="https://github.com/vlovgr/cats-parse-phc/blob/0ba77777e20f923e114e22a23c68ec9a817d1a84/modules/core/shared/src/main/scala/cats/parse/phc/BcryptSalt.scala#L42" target="_blank">BcryptSalt.scala</a>
               </dd>
              </dl>
             </div>
@@ -170,7 +271,35 @@ node3 -> node2;
              <dl class="attributes attributes-small">
               <dt class="body-small">Source</dt>
               <dd class="body-medium">
-               <a href="https://github.com/vlovgr/cats-parse-phc/blob/cc0fd76086706cd917309fe19630968594f57d1c/modules/core/shared/src/main/scala/cats/parse/phc/BcryptSalt.scala#L51" target="_blank">BcryptSalt.scala</a>
+               <a href="https://github.com/vlovgr/cats-parse-phc/blob/0ba77777e20f923e114e22a23c68ec9a817d1a84/modules/core/shared/src/main/scala/cats/parse/phc/BcryptSalt.scala#L50" target="_blank">BcryptSalt.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="unapply-34d">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="BcryptSalt$.html#unapply-34d" t="n" class="documentableName ">unapply</a>(<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">salt</span>: <a href="BcryptSalt.html" t="t">BcryptSalt</a>): <a href="https://www.scala-lang.org/api/2.13.18/scala/Some.html" t="t">Some</a>[<a href="https://javadoc.io/doc/org.scodec/scodec-bits_3/1.2.5/scodec/bits/ByteVector.html" t="t">ByteVector</a>]
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="cover">
+             <div class="doc"></div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">Source</dt>
+              <dd class="body-medium">
+               <a href="https://github.com/vlovgr/cats-parse-phc/blob/0ba77777e20f923e114e22a23c68ec9a817d1a84/modules/core/shared/src/main/scala/cats/parse/phc/BcryptSalt.scala#L39" target="_blank">BcryptSalt.scala</a>
               </dd>
              </dl>
             </div>
@@ -211,7 +340,7 @@ node3 -> node2;
              <dl class="attributes attributes-small">
               <dt class="body-small">Source</dt>
               <dd class="body-medium">
-               <a href="https://github.com/vlovgr/cats-parse-phc/blob/cc0fd76086706cd917309fe19630968594f57d1c/modules/core/shared/src/main/scala/cats/parse/phc/BcryptSalt.scala#L58" target="_blank">BcryptSalt.scala</a>
+               <a href="https://github.com/vlovgr/cats-parse-phc/blob/0ba77777e20f923e114e22a23c68ec9a817d1a84/modules/core/shared/src/main/scala/cats/parse/phc/BcryptSalt.scala#L71" target="_blank">BcryptSalt.scala</a>
               </dd>
              </dl>
             </div>
@@ -254,7 +383,7 @@ node3 -> node2;
              <dl class="attributes attributes-small">
               <dt class="body-small">Source</dt>
               <dd class="body-medium">
-               <a href="https://github.com/vlovgr/cats-parse-phc/blob/cc0fd76086706cd917309fe19630968594f57d1c/modules/core/shared/src/main/scala/cats/parse/phc/BcryptSalt.scala#L64" target="_blank">BcryptSalt.scala</a>
+               <a href="https://github.com/vlovgr/cats-parse-phc/blob/0ba77777e20f923e114e22a23c68ec9a817d1a84/modules/core/shared/src/main/scala/cats/parse/phc/BcryptSalt.scala#L77" target="_blank">BcryptSalt.scala</a>
               </dd>
              </dl>
             </div>
@@ -282,7 +411,7 @@ node3 -> node2;
              <dl class="attributes attributes-small">
               <dt class="body-small">Source</dt>
               <dd class="body-medium">
-               <a href="https://github.com/vlovgr/cats-parse-phc/blob/cc0fd76086706cd917309fe19630968594f57d1c/modules/core/shared/src/main/scala/cats/parse/phc/BcryptSalt.scala#L67" target="_blank">BcryptSalt.scala</a>
+               <a href="https://github.com/vlovgr/cats-parse-phc/blob/0ba77777e20f923e114e22a23c68ec9a817d1a84/modules/core/shared/src/main/scala/cats/parse/phc/BcryptSalt.scala#L80" target="_blank">BcryptSalt.scala</a>
               </dd>
              </dl>
             </div>
@@ -297,4 +426,4 @@ node3 -> node2;
    </div>
   </div>
  </div>
-</section></div><div id="toc" class="body-small"><div id="toc-container"><span class="toc-title h200">In this article</span><nav class="toc-nav"><ul class="toc-list"><li><a href="#attributes">Attributes</a></li><li><a href="#members-list">Members list</a><ul><li><a href="#Value-members">Value members</a><ul><li><a href="#Concrete-methods">Concrete methods</a></li><li><a href="#Concrete-fields">Concrete fields</a></li></ul></li><li><a href="#Implicits">Implicits</a><ul><li><a href="#Implicits">Implicits</a></li></ul></li></ul></li></ul></nav></div></div></div><div id="footer" class="body-small mobile-footer"><div class="left-container">Generated with</div><div class="right-container"><a href="https://github.com/vlovgr/cats-parse-phc"><button class="icon-button gh"></button></a><div class="text">Licensed under Apache License, Version 2.0.</div></div><div class="text-mobile">Licensed under Apache License, Version 2.0.</div></div></div></div></body></html>
+</section></div><div id="toc" class="body-small"><div id="toc-container"><span class="toc-title h200">In this article</span><nav class="toc-nav"><ul class="toc-list"><li><a href="#attributes">Attributes</a></li><li><a href="#members-list">Members list</a><ul><li><a href="#Type-members">Type members</a><ul><li><a href="#Inherited-and-Abstract-types">Inherited and Abstract types</a></li></ul></li><li><a href="#Value-members">Value members</a><ul><li><a href="#Concrete-methods">Concrete methods</a></li><li><a href="#Concrete-fields">Concrete fields</a></li></ul></li><li><a href="#Implicits">Implicits</a><ul><li><a href="#Implicits">Implicits</a></li></ul></li></ul></li></ul></nav></div></div></div><div id="footer" class="body-small mobile-footer"><div class="left-container">Generated with</div><div class="right-container"><a href="https://github.com/vlovgr/cats-parse-phc"><button class="icon-button gh"></button></a><div class="text">Licensed under Apache License, Version 2.0.</div></div><div class="text-mobile">Licensed under Apache License, Version 2.0.</div></div></div></div></body></html>

@@ -10,7 +10,7 @@
 </div>
 <div class="main-signature mono-small-block">
  <div class="signature">
-  <span class="modifiers"><span t="k">sealed abstract case </span></span><span class="kind"><span t="k">class </span></span><a href="BcryptHash.html" t="n" class="documentableName ">BcryptHash</a>(<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">bytes</span>: <a href="https://javadoc.io/doc/org.scodec/scodec-bits_3/1.2.5/scodec/bits/ByteVector.html" t="t">ByteVector</a>)
+  <span class="modifiers"><span t="k">sealed abstract </span></span><span class="kind"><span t="k">class </span></span><a href="BcryptHash.html" t="n" class="documentableName ">BcryptHash</a>
  </div>
 </div>
 <div class="cover">
@@ -24,7 +24,7 @@
    </dd>
    <dt class="body-small">Source</dt>
    <dd class="body-medium">
-    <a href="https://github.com/vlovgr/cats-parse-phc/blob/cc0fd76086706cd917309fe19630968594f57d1c/modules/core/shared/src/main/scala/cats/parse/phc/BcryptHash.scala#L25" target="_blank">BcryptHash.scala</a>
+    <a href="https://github.com/vlovgr/cats-parse-phc/blob/0ba77777e20f923e114e22a23c68ec9a817d1a84/modules/core/shared/src/main/scala/cats/parse/phc/BcryptHash.scala#L25" target="_blank">BcryptHash.scala</a>
    </dd>
    <dt class="body-small">Graph</dt>
    <dd class="body-medium">
@@ -36,21 +36,12 @@
 node1 [id=node1, label="<span style=\"color: #FFFFFF;\">class <span data-unresolved-link=\"\" t=\"n\">Object</span></span>", class="class vertex"];
 node2 [id=node2, label="<span style=\"color: #FFFFFF;\">class <span data-unresolved-link=\"\" t=\"n\">Any</span></span>", class="class vertex"];
 node3 [id=node3, label="<span style=\"color: #FFFFFF;\">trait <span data-unresolved-link=\"\" t=\"n\">Matchable</span></span>", class="trait vertex"];
-node4 [id=node4, label="<span style=\"color: #FFFFFF;\">trait <a href=\"https://www.scala-lang.org/api/2.13.18/scala/Product.html\" t=\"n\">Product</a></span>", class="trait vertex"];
-node5 [id=node5, label="<span style=\"color: #FFFFFF;\">trait <a href=\"https://www.scala-lang.org/api/2.13.18/scala/Equals.html\" t=\"n\">Equals</a></span>", class="trait vertex"];
-node6 [id=node6, label="<span style=\"color: #FFFFFF;\">class <a href=\"https://www.scala-lang.org/api/2.13.18/scala.html#Serializable\" t=\"n\">Serializable</a></span>", class="class vertex"];
 
 
  node0 -> node1;
 node1 -> node2;
 node1 -> node3;
 node3 -> node2;
-node0 -> node4;
-node4 -> node2;
-node4 -> node5;
-node5 -> node2;
-node0 -> node6;
-node6 -> node2;
 
 }
 </script>
@@ -60,15 +51,6 @@ node6 -> node2;
    <dd class="body-medium">
     <div class="mono-small-block supertypes">
      <div>
-      trait <span data-unresolved-link="" t="n">Serializable</span>
-     </div>
-     <div>
-      trait <a href="https://www.scala-lang.org/api/2.13.18/scala/Product.html" t="n">Product</a>
-     </div>
-     <div>
-      trait <a href="https://www.scala-lang.org/api/2.13.18/scala/Equals.html" t="n">Equals</a>
-     </div>
-     <div>
       class <span data-unresolved-link="" t="n">Object</span>
      </div>
      <div>
@@ -77,7 +59,7 @@ node6 -> node2;
      <div>
       class <span data-unresolved-link="" t="n">Any</span>
      </div>
-     <span class="show-all-code show-content text-button h100">Show all</span>
+     <span></span>
     </div>
    </dd>
   </dl>
@@ -97,18 +79,18 @@ node6 -> node2;
       <div class="member-group-header">
        <h3 data-togglable="Value members" class="h400">Value members</h3>
       </div>
-      <section id="Concrete-methods">
+      <section id="Abstract-methods">
        <div class="documentableList expand">
         <div class="documentableList-expander">
          <button class="icon-button show-content expand"></button>
-         <h4 class="groupHeader h200">Concrete methods</h4>
+         <h4 class="groupHeader h200">Abstract methods</h4>
         </div>
-        <div class="documentableElement" id="show-0" data-f-keywords="final">
+        <div class="documentableElement" id="bytes-0">
          <div class="documentableElement-expander">
           <button class="icon-button ar show-content"></button>
           <div class="header monospace mono-medium">
            <div class="signature">
-            <span class="modifiers"><span t="k">final </span></span><span class="kind"><span t="k">def </span></span><a href="BcryptHash.html#show-0" t="n" class="documentableName ">show</a>: <a href="https://www.scala-lang.org/api/2.13.18/scala/Predef$.html#String" t="t">String</a>
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="BcryptHash.html#bytes-0" t="n" class="documentableName ">bytes</a>: <a href="https://javadoc.io/doc/org.scodec/scodec-bits_3/1.2.5/scodec/bits/ByteVector.html" t="t">ByteVector</a>
            </div>
           </div>
          </div>
@@ -123,7 +105,7 @@ node6 -> node2;
              <dl class="attributes attributes-small">
               <dt class="body-small">Source</dt>
               <dd class="body-medium">
-               <a href="https://github.com/vlovgr/cats-parse-phc/blob/cc0fd76086706cd917309fe19630968594f57d1c/modules/core/shared/src/main/scala/cats/parse/phc/BcryptHash.scala#L29" target="_blank">BcryptHash.scala</a>
+               <a href="https://github.com/vlovgr/cats-parse-phc/blob/0ba77777e20f923e114e22a23c68ec9a817d1a84/modules/core/shared/src/main/scala/cats/parse/phc/BcryptHash.scala#L26" target="_blank">BcryptHash.scala</a>
               </dd>
              </dl>
             </div>
@@ -131,12 +113,12 @@ node6 -> node2;
           </div>
          </div>
         </div>
-        <div class="documentableElement" id="toBcryptBase64-0" data-f-keywords="final">
+        <div class="documentableElement" id="show-0">
          <div class="documentableElement-expander">
           <button class="icon-button ar show-content"></button>
           <div class="header monospace mono-medium">
            <div class="signature">
-            <span class="modifiers"><span t="k">final </span></span><span class="kind"><span t="k">def </span></span><a href="BcryptHash.html#toBcryptBase64-0" t="n" class="documentableName ">toBcryptBase64</a>: <a href="https://www.scala-lang.org/api/2.13.18/scala/Predef$.html#String" t="t">String</a>
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="BcryptHash.html#show-0" t="n" class="documentableName ">show</a>: <a href="https://www.scala-lang.org/api/2.13.18/scala/Predef$.html#String" t="t">String</a>
            </div>
           </div>
          </div>
@@ -151,7 +133,7 @@ node6 -> node2;
              <dl class="attributes attributes-small">
               <dt class="body-small">Source</dt>
               <dd class="body-medium">
-               <a href="https://github.com/vlovgr/cats-parse-phc/blob/cc0fd76086706cd917309fe19630968594f57d1c/modules/core/shared/src/main/scala/cats/parse/phc/BcryptHash.scala#L26" target="_blank">BcryptHash.scala</a>
+               <a href="https://github.com/vlovgr/cats-parse-phc/blob/0ba77777e20f923e114e22a23c68ec9a817d1a84/modules/core/shared/src/main/scala/cats/parse/phc/BcryptHash.scala#L30" target="_blank">BcryptHash.scala</a>
               </dd>
              </dl>
             </div>
@@ -159,12 +141,12 @@ node6 -> node2;
           </div>
          </div>
         </div>
-        <div class="documentableElement" id="toPhc-0" data-f-keywords="final">
+        <div class="documentableElement" id="toBcryptBase64-0">
          <div class="documentableElement-expander">
           <button class="icon-button ar show-content"></button>
           <div class="header monospace mono-medium">
            <div class="signature">
-            <span class="modifiers"><span t="k">final </span></span><span class="kind"><span t="k">def </span></span><a href="BcryptHash.html#toPhc-0" t="n" class="documentableName ">toPhc</a>: <a href="PhcHash.html" t="t">PhcHash</a>
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="BcryptHash.html#toBcryptBase64-0" t="n" class="documentableName ">toBcryptBase64</a>: <a href="https://www.scala-lang.org/api/2.13.18/scala/Predef$.html#String" t="t">String</a>
            </div>
           </div>
          </div>
@@ -179,7 +161,7 @@ node6 -> node2;
              <dl class="attributes attributes-small">
               <dt class="body-small">Source</dt>
               <dd class="body-medium">
-               <a href="https://github.com/vlovgr/cats-parse-phc/blob/cc0fd76086706cd917309fe19630968594f57d1c/modules/core/shared/src/main/scala/cats/parse/phc/BcryptHash.scala#L35" target="_blank">BcryptHash.scala</a>
+               <a href="https://github.com/vlovgr/cats-parse-phc/blob/0ba77777e20f923e114e22a23c68ec9a817d1a84/modules/core/shared/src/main/scala/cats/parse/phc/BcryptHash.scala#L28" target="_blank">BcryptHash.scala</a>
               </dd>
              </dl>
             </div>
@@ -187,12 +169,12 @@ node6 -> node2;
           </div>
          </div>
         </div>
-        <div class="documentableElement" id="toString-0" data-f-keywords="final,override">
+        <div class="documentableElement" id="toPhc-0">
          <div class="documentableElement-expander">
           <button class="icon-button ar show-content"></button>
           <div class="header monospace mono-medium">
            <div class="signature">
-            <span class="modifiers"><span t="k">final override </span></span><span class="kind"><span t="k">def </span></span><a href="BcryptHash.html#toString-0" t="n" class="documentableName ">toString</a>: <a href="https://www.scala-lang.org/api/2.13.18/scala/Predef$.html#String" t="t">String</a>
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="BcryptHash.html#toPhc-0" t="n" class="documentableName ">toPhc</a>: <a href="PhcHash.html" t="t">PhcHash</a>
            </div>
           </div>
          </div>
@@ -201,95 +183,13 @@ node6 -> node2;
           <div>
            <div class="originInfo"></div>
            <div class="memberDocumentation">
-            <div class="documentableBrief doc">
-             <p><span>Returns a string representation of the object.</span></p>
-            </div>
             <div class="cover">
-             <div class="doc">
-              <div>
-               <p><span><span>Returns a string representation of the object.</span></span></p>
-               <p>The default representation is platform dependent.</p>
-              </div>
-             </div>
+             <div class="doc"></div>
              <h2 class="h200">Attributes</h2>
              <dl class="attributes attributes-small">
-              <dt class="body-small">Returns</dt>
-              <dd class="body-medium">
-               <p><span><span>a string representation of the object.</span></span></p>
-              </dd>
-              <dt class="body-small">Definition Classes</dt>
-              <dd class="body-medium">
-               <div>
-                <span data-unresolved-link="">Any</span>
-               </div>
-              </dd>
               <dt class="body-small">Source</dt>
               <dd class="body-medium">
-               <a href="https://github.com/vlovgr/cats-parse-phc/blob/cc0fd76086706cd917309fe19630968594f57d1c/modules/core/shared/src/main/scala/cats/parse/phc/BcryptHash.scala#L32" target="_blank">BcryptHash.scala</a>
-              </dd>
-             </dl>
-            </div>
-           </div>
-          </div>
-         </div>
-        </div>
-       </div>
-      </section>
-      <section id="Inherited-methods">
-       <div class="documentableList expand">
-        <div class="documentableList-expander">
-         <button class="icon-button show-content expand"></button>
-         <h4 class="groupHeader h200">Inherited methods</h4>
-        </div>
-        <div class="documentableElement" id="productElementNames-0" data-f-inherited="Product">
-         <div class="documentableElement-expander">
-          <button class="icon-button ar show-content"></button>
-          <div class="header monospace mono-medium">
-           <div class="signature">
-            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="BcryptHash.html#productElementNames-0" t="n" class="documentableName ">productElementNames</a>: <a href="https://www.scala-lang.org/api/2.13.18/scala/collection/Iterator.html" t="t">Iterator</a>[<a href="https://www.scala-lang.org/api/2.13.18/scala/Predef$.html#String" t="t">String</a>]
-           </div>
-          </div>
-         </div>
-         <div class="docs">
-          <span class="modifiers"></span>
-          <div>
-           <div class="originInfo"></div>
-           <div class="memberDocumentation">
-            <div class="cover">
-             <div class="doc"></div>
-             <h2 class="h200">Attributes</h2>
-             <dl class="attributes attributes-small">
-              <dt class="body-small">Inherited from:</dt>
-              <dd class="body-medium">
-               <a href="https://www.scala-lang.org/api/2.13.18/scala/Product.html#productElementNames:Iterator[String]">Product</a>
-              </dd>
-             </dl>
-            </div>
-           </div>
-          </div>
-         </div>
-        </div>
-        <div class="documentableElement" id="productIterator-0" data-f-inherited="Product">
-         <div class="documentableElement-expander">
-          <button class="icon-button ar show-content"></button>
-          <div class="header monospace mono-medium">
-           <div class="signature">
-            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="BcryptHash.html#productIterator-0" t="n" class="documentableName ">productIterator</a>: <a href="https://www.scala-lang.org/api/2.13.18/scala/collection/Iterator.html" t="t">Iterator</a>[<span data-unresolved-link="" t="t">Any</span>]
-           </div>
-          </div>
-         </div>
-         <div class="docs">
-          <span class="modifiers"></span>
-          <div>
-           <div class="originInfo"></div>
-           <div class="memberDocumentation">
-            <div class="cover">
-             <div class="doc"></div>
-             <h2 class="h200">Attributes</h2>
-             <dl class="attributes attributes-small">
-              <dt class="body-small">Inherited from:</dt>
-              <dd class="body-medium">
-               <a href="https://www.scala-lang.org/api/2.13.18/scala/Product.html#productIterator:Iterator[Any]">Product</a>
+               <a href="https://github.com/vlovgr/cats-parse-phc/blob/0ba77777e20f923e114e22a23c68ec9a817d1a84/modules/core/shared/src/main/scala/cats/parse/phc/BcryptHash.scala#L32" target="_blank">BcryptHash.scala</a>
               </dd>
              </dl>
             </div>
@@ -304,4 +204,4 @@ node6 -> node2;
    </div>
   </div>
  </div>
-</section></div><div id="toc" class="body-small"><div id="toc-container"><span class="toc-title h200">In this article</span><nav class="toc-nav"><ul class="toc-list"><li><a href="#attributes">Attributes</a></li><li><a href="#members-list">Members list</a><ul><li><a href="#Value-members">Value members</a><ul><li><a href="#Concrete-methods">Concrete methods</a></li><li><a href="#Inherited-methods">Inherited methods</a></li></ul></li></ul></li></ul></nav></div></div></div><div id="footer" class="body-small mobile-footer"><div class="left-container">Generated with</div><div class="right-container"><a href="https://github.com/vlovgr/cats-parse-phc"><button class="icon-button gh"></button></a><div class="text">Licensed under Apache License, Version 2.0.</div></div><div class="text-mobile">Licensed under Apache License, Version 2.0.</div></div></div></div></body></html>
+</section></div><div id="toc" class="body-small"><div id="toc-container"><span class="toc-title h200">In this article</span><nav class="toc-nav"><ul class="toc-list"><li><a href="#attributes">Attributes</a></li><li><a href="#members-list">Members list</a><ul><li><a href="#Value-members">Value members</a><ul><li><a href="#Abstract-methods">Abstract methods</a></li></ul></li></ul></li></ul></nav></div></div></div><div id="footer" class="body-small mobile-footer"><div class="left-container">Generated with</div><div class="right-container"><a href="https://github.com/vlovgr/cats-parse-phc"><button class="icon-button gh"></button></a><div class="text">Licensed under Apache License, Version 2.0.</div></div><div class="text-mobile">Licensed under Apache License, Version 2.0.</div></div></div></div></body></html>
